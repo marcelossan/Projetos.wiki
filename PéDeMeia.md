@@ -1,0 +1,3 @@
+**### Política de privacidade**
+
+O aplicativo PéDeMeia foi desenvolvido com a finalidade de ajudar as pessoas a controlar suas finanças, os dados inseridos pelos usuários são armazenados apenas no aparelho do mesmo, na base de dados nativa do sistema android, e em nenhum momento esses dados são compartilhados com terceiros, uma vez que apenas o próprio usuário tem acesso aos mesmos. O único agente capaz de compartilhar os dados inseridos na aplicação é o próprio usuário. O Aplicativo não faz uso da internet para receber ou compartilhar dados, todos os dados são gerados e consumidos no próprio aparelho do utilizador.
